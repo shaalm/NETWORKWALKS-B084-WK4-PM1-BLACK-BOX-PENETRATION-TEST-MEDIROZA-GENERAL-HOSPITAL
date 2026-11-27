@@ -45,7 +45,8 @@ The site has a Patient Portal login. Initial reconnaissance included inspecting 
 *   `/staff/`
 *   `/old/`
 
-![Robots.txt Enumeration](1.Directory indexing.png)
+![Robots.txt Enumeration]
+(1.Directory indexing.png)
 
 ### 5.2 Testing for SQL Injection
 Navigating to the Patient Portal (`/patient/login.php`), I tested the login form for SQL injection.
