@@ -63,7 +63,7 @@ This confirms the login form passes user input directly into a SQL query without
 
 This logged straight into the "My lab reports" page without knowing any valid password.
 
-![Patient Portal Accessed](Loggedinwithmylabreports.png)
+![Patient Portal Accessed](3.Logged_in_withmy_labre_ports.png)
 
 Three encrypted PDF lab reports were available for download: `patient_report_1.pdf`, `patient_report_2.pdf`, `patient_report_3.pdf`.
 
