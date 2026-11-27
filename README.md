@@ -55,7 +55,7 @@ Navigating to the Patient Portal (`/patient/login.php`), I tested the login form
 **Result:** A raw MySQL error was returned to the browser:
 > `Warning: mysqli_query(): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ''' OR '1'='1' at line 1`
 
-![SQL Injection Error](2.Erroron login page.png)
+![SQL Injection Error](2.Error_on_login_page.png)
 
 This confirms the login form passes user input directly into a SQL query without sanitization — a classic SQL injection vulnerability.
 
