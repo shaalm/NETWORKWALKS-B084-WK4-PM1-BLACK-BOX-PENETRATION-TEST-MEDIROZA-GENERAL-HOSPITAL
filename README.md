@@ -162,12 +162,12 @@ The SQL backup contained sensitive tables, including:
 *   Continue with the next weekly projects of the Networkwalks Cybersecurity Program.
 *   Practice identifying SQL injection and directory listing issues on other practice targets.
 
-*Part of the Networkwalks Cybersecurity Program, Batch B084.*
+*Part of the Networkwalks Cybersecurity internship Program, Batch B084.*
 
 ---
 
 👤 **Author**
 **Chama Kasonde**
-Cybersecurity Professional B084
+Cybersecurity intern B084
 
 LinkedIn: https://www.linkedin.com/in/chama-kasonde-548bab155/
