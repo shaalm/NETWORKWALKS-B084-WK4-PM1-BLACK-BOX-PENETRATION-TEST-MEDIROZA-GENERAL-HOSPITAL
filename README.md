@@ -87,7 +87,7 @@ For the first two reports (`patient_report_1.pdf` and `patient_report_2.pdf`), a
 
 The tool successfully processed the hash and cracked the weak password protecting the documents.
 
-![Password Cracked Successfully](Screenshots/password_cracked_success.png)
+![Password Cracked Successfully](9.Password_Patient_report_1.png)
 
 **Results:**
 *   PDF 1 cracked `patient_report_1.pdf` → password `123456`
@@ -97,13 +97,13 @@ The tool successfully processed the hash and cracked the weak password protectin
 For the third report (`Report_3.pdf`), an AI-assisted local cracking approach was utilized via the HexStrike AI environment.
 
 **Hash Calculation:** Using the HexStrike AI interface (Sonnet 5), the PDF file path was provided to calculate the initial hashes (MD5, SHA-1, SHA-256).
-![HexStrike AI Hash Calculation](Screenshots/hexstrike_hash_calc.png)
+![HexStrike AI Hash Calculation](17.Hex_Paitent_Report_3.png)
 
 **John the Ripper Execution:** The AI was then prompted to use the John the Ripper (JTR) tool within the HexStrike MCP server against the PDF file using the `rockyou.txt` wordlist.
 
 During execution, the AI identified a parsing issue: the `P` (permissions) field in the extracted `$pdf$` hash needed to be a signed 32-bit integer, but the generator outputted it as an unsigned value (`4294967292` instead of `-4`). The AI corrected the hash format and successfully executed John the Ripper.
 
-![HexStrike AI JtR Execution](Screenshots/hexstrike_jtr_execution.png)
+![HexStrike AI JtR Execution](18.Hex_Password_Paitent_Report_3.png)
 
 **Result:** 
 *   PDF 3 cracked `Report_3.pdf` → password `!@#$%^&`
@@ -111,8 +111,8 @@ During execution, the AI identified a parsing issue: the `P` (permissions) field
 ### 6.3 PDF Content
 The PDFs were opened using the cracked passwords. 
 
-![PDF Password Prompt](Screenshots/pdf_password_prompt.png)
-![PDF Opened](Screenshots/pdf_opened.png)
+![PDF Password Prompt](19.Hex_Passwordinput_Paitent_Report_3.png)
+![PDF Opened](20.Paitent_Report_3.png)
 
 The files were confidential pathology lab reports containing patient full names, patient IDs, dates of birth, referring doctors, and lab test results (e.g., Emily Thompson's report).
 
