@@ -126,6 +126,7 @@ During the initial reconnaissance phase (Milestone 1), the `robots.txt` file exp
 ![Directory Listing /old/](4.Old_files.png)
 
 `mediroza_db_backup_2019.sql` | `2026-09-04 02:02` | `7k`
+![mediroza_db_backup_2019.sql](21.Medirooza_db_backup_2019.png)
 
 ### 7.2 Confidential Data Inside the Backup
 The SQL backup contained sensitive tables, including:
