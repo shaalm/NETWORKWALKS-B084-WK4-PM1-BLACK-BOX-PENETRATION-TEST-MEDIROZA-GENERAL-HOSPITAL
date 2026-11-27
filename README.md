@@ -45,8 +45,7 @@ The site has a Patient Portal login. Initial reconnaissance included inspecting 
 *   `/staff/`
 *   `/old/`
 
-![Robots.txt Enumeration]
-(1.Directory indexing.png)
+![Robots.txt Enumeration](1.Directory_indexing.png)
 
 ### 5.2 Testing for SQL Injection
 Navigating to the Patient Portal (`/patient/login.php`), I tested the login form for SQL injection.
@@ -64,11 +63,11 @@ This confirms the login form passes user input directly into a SQL query without
 
 This logged straight into the "My lab reports" page without knowing any valid password.
 
-![Patient Portal Accessed](3.Logged_in_withmy_labre_ports.png)
+![Patient Portal Accessed](3.Logged_in_withmy_lab_reports.png)
 
 Three encrypted PDF lab reports were available for download: `patient_report_1.pdf`, `patient_report_2.pdf`, `patient_report_3.pdf`.
 
-![Reports Download](5.Patientdocsanddownloaded.png)
+![Reports Download](5.Patient_docs_and_downloaded.png)
 
 **Finding:** Authentication Bypass via SQL Injection — **Critical**.
 
@@ -84,7 +83,7 @@ For the first two reports (`patient_report_1.pdf` and `patient_report_2.pdf`), a
 
 **Password Cracking:** The extracted hashes were loaded into the Networkwalks Password Cracker. A dictionary attack was launched.
 
-![Password Cracker Interface](Screenshots/password_cracker_interface.png)
+![Password Cracker Interface](8.Passwordcracker_Patient_report_1.png)
 
 The tool successfully processed the hash and cracked the weak password protecting the documents.
 
