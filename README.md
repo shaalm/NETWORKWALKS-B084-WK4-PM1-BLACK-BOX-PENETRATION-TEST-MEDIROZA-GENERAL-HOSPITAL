@@ -123,7 +123,7 @@ The files were confidential pathology lab reports containing patient full names,
 ### 7.1 Following the Clue
 During the initial reconnaissance phase (Milestone 1), the `robots.txt` file exposed the `/old/` directory. Browsing to `https://medirozahospital.com/old/` revealed an unprotected directory listing (instead of a 403 Forbidden), exposing a database backup file.
 
-![Directory Listing /old/](Screenshots/old_directory_listing.png)
+![Directory Listing /old/](4.Old_files.png)
 
 `mediroza_db_backup_2019.sql` | `2026-09-04 02:02` | `7k`
 
